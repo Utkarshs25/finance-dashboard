@@ -1,0 +1,3 @@
+com\finance\dashboard\FinanceDashboardApplicationTest.class
+com\finance\dashboard\service\TransactionServiceTest.class
+com\finance\dashboard\service\AuthServiceTest.class
