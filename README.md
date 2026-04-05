@@ -107,9 +107,9 @@ mvn clean install -DskipTests
 mvn spring-boot:run
 ```
 
-The server starts at **http://localhost:8080**
+The server starts at **http://localhost:8090**
 
-The H2 console (database browser) is available at **http://localhost:8080/h2-console**
+The H2 console (database browser) is available at **http://localhost:8090/h2-console**
 - JDBC URL: `jdbc:h2:mem:financedb`
 - Username: `sa` | Password: *(leave blank)*
 
